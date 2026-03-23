@@ -1,1 +1,1 @@
-worker: python gallagherBot.py
+worker: python gallagherai.py
